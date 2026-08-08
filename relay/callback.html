@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>relay authorization</title>
+<body style="font-family: system-ui; background: #0a1524; color: #eaf2fb; display: grid; place-items: center; height: 100vh; margin: 0">
+  <div style="max-width: 480px; text-align: center">
+    <h2>relay authorization</h2>
+    <p>Copy this code back into the terminal:</p>
+    <code id="code" style="font-size: 20px; background: #1e2c3e; padding: 12px 18px; border-radius: 8px; display: inline-block; word-break: break-all"></code>
+  </div>
+  <script>
+    document.getElementById("code").textContent =
+      new URLSearchParams(location.search).get("code") || "(no code in URL)";
+  </script>
+</body>
